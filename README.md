@@ -1,4 +1,4 @@
-![alt text](/MacSnow.png)
+
 
 MacSnow v1.0.0 — Holiday Release ❄️
 
@@ -6,7 +6,7 @@ Welcome to the initial launch of MacSnow, a lightweight, high-performance holida
 
 This utility has been built from the ground up to be ultra-lean and energy-efficient so you can safely run it in the background all holiday season without draining your battery or spinning your Mac's fans.
 
-![alt text](/MacSnow-screenshot.jpg)
+
 
 Key Features
 
